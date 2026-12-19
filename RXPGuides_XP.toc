@@ -1,0 +1,11 @@
+## Interface: 11509, 38002, 50504, 120007, 120105, 16001
+## Title: RestedXP Companion - XP Tracker
+## Notes: XP rates, kill rates and leveling estimates for RestedXP.
+## Version: 1.0.0
+## Dependencies: RXPGuides
+## SavedVariables: RXPXPSettings
+
+Tracker.lua
+Guide.lua
+Bank.lua
+Display.lua
